@@ -434,8 +434,8 @@ for name in sorted(used - STRUCTURAL):
 # so a group of seven reads 3/2/2. A grid would place them across and leave a
 # ragged final row, so the column rule is the requirement, not a preference.
 groups = [el for el in doc.elements if "board__group" in el.classes()]
-check(len(groups) == 3, "expected 3 board groups, found %d" % len(groups))
-for mod in ("exec", "member", "advisory"):
+check(len(groups) == 4, "expected 4 board groups, found %d" % len(groups))
+for mod in ("exec", "member", "affiliate", "advisory"):
     check(any("board__group--%s" % mod in g.classes() for g in groups),
           "board group modifier --%s is missing" % mod)
     check(re.search(r"\.board__group--%s\s*\{[^}]*color:" % mod, css),
