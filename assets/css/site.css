@@ -753,9 +753,11 @@ button.ph[disabled] { opacity: 1; }   /* keep the designed contrast, not the UA'
   text-transform: uppercase;
 }
 .board__dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
-/* Three distinct tones on ink, all clearing AA: 6.21 / 5.90 / 8.02 to 1. */
+/* Four distinct tones on ink, all clearing AA: peach / sage / cream /
+   sage-light (contrast suite holds each). --member is the Producer group. */
 .board__group--exec { color: var(--peach); }
 .board__group--member { color: var(--sage); }
+.board__group--affiliate { color: var(--cream); }
 .board__group--advisory { color: var(--sage-light); }
 
 /* Columns rather than a grid: names flow down one column and into the next, so

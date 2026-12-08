@@ -1,6 +1,6 @@
 # circular-textile-alliance-org
 
-> **Version:** 0.15.9 · **Design:** [Figma Make — Redesign Institutional Website](https://www.figma.com/make/pYrwXChqTORzVAjL3X3DI5/Redesign-Institutional-Website) · **Security:** [SECURITY.md](./SECURITY.md) · **Changelog:** [CHANGELOG.md](./CHANGELOG.md)
+> **Version:** 0.15.10 · **Design:** [Figma Make — Redesign Institutional Website](https://www.figma.com/make/pYrwXChqTORzVAjL3X3DI5/Redesign-Institutional-Website) · **Security:** [SECURITY.md](./SECURITY.md) · **Changelog:** [CHANGELOG.md](./CHANGELOG.md)
 
 The website for the **Circular Textile Alliance** — a static, single-page
 institutional site built from the Figma design above, published to GitHub Pages
@@ -268,8 +268,9 @@ that went nowhere — is replaced by who can take part, the current board, why
 join, the partnership philosophy and how to get involved. The section keeps its
 ink ground. Headings are `--peach`, which the reference asks for and which
 measures 6.21:1 on `--ink`, clearing AA for normal text and not only for the
-large sizes it is used at. The board's three group markers keep the design's
-peach / sage / third-tone scheme at 6.21, 5.90 and 8.02 to 1; the reference's
+large sizes it is used at. The board's group markers keep the design's
+peach / sage / third-tone scheme at 6.21, 5.90 and 8.02 to 1, with cream for
+the fourth (Affiliate) group; the reference's
 blue for the third is not in this palette, so `--sage-light` holds that slot as
 it already did.
 

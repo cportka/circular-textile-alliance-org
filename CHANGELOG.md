@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format follows Keep
 (https://keepachangelog.com) and the project uses Semantic Versioning (https://semver.org).
 Every change bumps the version and adds an entry below.
 
+## [0.15.10] - 2026-12-08
+
+### Changed
+- **Current Board Members** regrouped: Executive Board unchanged; *Members*
+  becomes **Producer Members** (Alix Vasquez, Jaleh Factor, Carol Miltimore,
+  Shobha Phillips); new **Affiliate Members** (Kevin Ann Jordan, Carley
+  Brandau, Lindsay Medoff, Richard Cepeda); **Advisory Members** unchanged in
+  membership, label no longer says "(Non-Voting)". Jake Slayton is no longer
+  listed.
+- The fourth group gets a cream marker (`.board__group--affiliate`); the
+  `components` and `contrast` suites expect four groups and check its label.
+
 ## [0.15.9] - 2026-11-19
 
 ### Added
